@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.5.5](https://github.com/zendeskgarden/scripts/compare/v2.5.4...v2.5.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update figlet, lodash and @babel/core to patched versions ([#336](https://github.com/zendeskgarden/scripts/issues/336)) ([b4370f5](https://github.com/zendeskgarden/scripts/commit/b4370f5a1d44ab3008ccb295246b7c25a52bc72e))
+
 ## [2.5.4](https://github.com/zendeskgarden/scripts/compare/v2.5.3...v2.5.4) (2026-11-05)
 
 
